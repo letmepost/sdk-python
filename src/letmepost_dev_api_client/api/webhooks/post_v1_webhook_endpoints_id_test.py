@@ -84,7 +84,7 @@ def _build_response(
 def sync_detailed(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: TestWebhookDeliveryRequest | Unset = UNSET,
 ) -> Response[ApiError | TestWebhookDeliveryResponse]:
     """Send a synthetic test delivery
@@ -121,7 +121,7 @@ def sync_detailed(
 def sync(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: TestWebhookDeliveryRequest | Unset = UNSET,
 ) -> ApiError | TestWebhookDeliveryResponse | None:
     """Send a synthetic test delivery
@@ -153,7 +153,7 @@ def sync(
 async def asyncio_detailed(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: TestWebhookDeliveryRequest | Unset = UNSET,
 ) -> Response[ApiError | TestWebhookDeliveryResponse]:
     """Send a synthetic test delivery
@@ -188,7 +188,7 @@ async def asyncio_detailed(
 async def asyncio(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: TestWebhookDeliveryRequest | Unset = UNSET,
 ) -> ApiError | TestWebhookDeliveryResponse | None:
     """Send a synthetic test delivery

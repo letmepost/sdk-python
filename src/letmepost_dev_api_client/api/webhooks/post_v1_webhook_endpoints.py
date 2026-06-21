@@ -85,15 +85,15 @@ def _build_response(
 
 def sync_detailed(
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: CreateWebhookEndpointRequest,
     idempotency_key: str | Unset = UNSET,
 ) -> Response[ApiError | WebhookEndpointWithSecret]:
     """Register a webhook endpoint
 
-     Dashboard session only. The `signingSecret` is returned **once** at creation — used to verify the
-    HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An empty `events` array subscribes to
-    every event type.
+     Authenticated with an API key or dashboard session. The `signingSecret` is returned **once** at
+    creation and is used to verify the HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An
+    empty `events` array subscribes to every event type.
 
     Args:
         idempotency_key (str | Unset):  Example: post-launch-2026-05-15-001.
@@ -121,15 +121,15 @@ def sync_detailed(
 
 def sync(
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: CreateWebhookEndpointRequest,
     idempotency_key: str | Unset = UNSET,
 ) -> ApiError | WebhookEndpointWithSecret | None:
     """Register a webhook endpoint
 
-     Dashboard session only. The `signingSecret` is returned **once** at creation — used to verify the
-    HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An empty `events` array subscribes to
-    every event type.
+     Authenticated with an API key or dashboard session. The `signingSecret` is returned **once** at
+    creation and is used to verify the HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An
+    empty `events` array subscribes to every event type.
 
     Args:
         idempotency_key (str | Unset):  Example: post-launch-2026-05-15-001.
@@ -152,15 +152,15 @@ def sync(
 
 async def asyncio_detailed(
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: CreateWebhookEndpointRequest,
     idempotency_key: str | Unset = UNSET,
 ) -> Response[ApiError | WebhookEndpointWithSecret]:
     """Register a webhook endpoint
 
-     Dashboard session only. The `signingSecret` is returned **once** at creation — used to verify the
-    HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An empty `events` array subscribes to
-    every event type.
+     Authenticated with an API key or dashboard session. The `signingSecret` is returned **once** at
+    creation and is used to verify the HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An
+    empty `events` array subscribes to every event type.
 
     Args:
         idempotency_key (str | Unset):  Example: post-launch-2026-05-15-001.
@@ -186,15 +186,15 @@ async def asyncio_detailed(
 
 async def asyncio(
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
     body: CreateWebhookEndpointRequest,
     idempotency_key: str | Unset = UNSET,
 ) -> ApiError | WebhookEndpointWithSecret | None:
     """Register a webhook endpoint
 
-     Dashboard session only. The `signingSecret` is returned **once** at creation — used to verify the
-    HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An empty `events` array subscribes to
-    every event type.
+     Authenticated with an API key or dashboard session. The `signingSecret` is returned **once** at
+    creation and is used to verify the HMAC-SHA256 `X-Letmepost-Signature` header on every delivery. An
+    empty `events` array subscribes to every event type.
 
     Args:
         idempotency_key (str | Unset):  Example: post-launch-2026-05-15-001.

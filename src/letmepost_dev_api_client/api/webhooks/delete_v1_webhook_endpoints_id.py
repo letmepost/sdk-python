@@ -69,7 +69,7 @@ def _build_response(
 def sync_detailed(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> Response[ApiError | DeletedResponse]:
     """Delete a webhook endpoint
 
@@ -101,7 +101,7 @@ def sync_detailed(
 def sync(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> ApiError | DeletedResponse | None:
     """Delete a webhook endpoint
 
@@ -128,7 +128,7 @@ def sync(
 async def asyncio_detailed(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> Response[ApiError | DeletedResponse]:
     """Delete a webhook endpoint
 
@@ -158,7 +158,7 @@ async def asyncio_detailed(
 async def asyncio(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> ApiError | DeletedResponse | None:
     """Delete a webhook endpoint
 
