@@ -69,7 +69,7 @@ def _build_response(
 def sync_detailed(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> Response[ApiError | WebhookEndpoint]:
     """Fetch a webhook endpoint
 
@@ -98,7 +98,7 @@ def sync_detailed(
 def sync(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> ApiError | WebhookEndpoint | None:
     """Fetch a webhook endpoint
 
@@ -122,7 +122,7 @@ def sync(
 async def asyncio_detailed(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> Response[ApiError | WebhookEndpoint]:
     """Fetch a webhook endpoint
 
@@ -149,7 +149,7 @@ async def asyncio_detailed(
 async def asyncio(
     id: UUID,
     *,
-    client: AuthenticatedClient | Client,
+    client: AuthenticatedClient,
 ) -> ApiError | WebhookEndpoint | None:
     """Fetch a webhook endpoint
 
