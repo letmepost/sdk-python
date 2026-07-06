@@ -24,8 +24,8 @@ class ConnectDescriptorResponse:
         Attributes:
             platform (Platform): Supported platforms. `tiktok` is currently in App Review — connect requests return
                 `platform_not_enabled` until approval lands.
-            state (ConnectDescriptorResponseState): Platform enablement state. `pending` rejects `connect` with
-                `platform_not_enabled`.
+            state (ConnectDescriptorResponseState): Platform enablement state. `live` is production-ready; `trial` connects
+                but the upstream is sandboxed or rate-capped; `pending` rejects `connect` with `platform_not_enabled`.
             descriptor (ConnectDescriptorResponseDescriptor): Provider-specific connect descriptor — OAuth URL for OAuth
                 platforms, form schema for credential platforms.
     """

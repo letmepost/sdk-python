@@ -2,7 +2,7 @@ from enum import Enum
 
 
 class TargetOptionsType4Platform(str, Enum):
-    FACEBOOK = "facebook"
+    BLUESKY = "bluesky"
 
     def __str__(self) -> str:
         return str(self.value)

@@ -10,6 +10,7 @@ class ErrorCode(str, Enum):
     PLATFORM_REJECTED = "platform_rejected"
     PLATFORM_UNAVAILABLE = "platform_unavailable"
     PREFLIGHT_FAILED = "preflight_failed"
+    QUOTA_EXCEEDED = "quota_exceeded"
     RATE_LIMITED = "rate_limited"
     UNAUTHENTICATED = "unauthenticated"
     UNAUTHORIZED = "unauthorized"

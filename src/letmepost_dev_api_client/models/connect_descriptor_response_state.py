@@ -2,8 +2,8 @@ from enum import Enum
 
 
 class ConnectDescriptorResponseState(str, Enum):
+    LIVE = "live"
     PENDING = "pending"
-    STABLE = "stable"
     TRIAL = "trial"
 
     def __str__(self) -> str:
