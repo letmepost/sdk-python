@@ -63,12 +63,15 @@ from .target_options_type_2 import TargetOptionsType2
 from .target_options_type_2_platform import TargetOptionsType2Platform
 from .target_options_type_3 import TargetOptionsType3
 from .target_options_type_3_platform import TargetOptionsType3Platform
+from .target_options_type_3_privacy import TargetOptionsType3Privacy
 from .target_options_type_4 import TargetOptionsType4
 from .target_options_type_4_platform import TargetOptionsType4Platform
 from .target_options_type_5 import TargetOptionsType5
 from .target_options_type_5_platform import TargetOptionsType5Platform
 from .target_options_type_6 import TargetOptionsType6
 from .target_options_type_6_platform import TargetOptionsType6Platform
+from .target_options_type_7 import TargetOptionsType7
+from .target_options_type_7_platform import TargetOptionsType7Platform
 from .test_webhook_delivery_request import TestWebhookDeliveryRequest
 from .test_webhook_delivery_response import TestWebhookDeliveryResponse
 from .test_webhook_delivery_response_sent_event import TestWebhookDeliveryResponseSentEvent
@@ -142,12 +145,15 @@ __all__ = (
     "TargetOptionsType2Platform",
     "TargetOptionsType3",
     "TargetOptionsType3Platform",
+    "TargetOptionsType3Privacy",
     "TargetOptionsType4",
     "TargetOptionsType4Platform",
     "TargetOptionsType5",
     "TargetOptionsType5Platform",
     "TargetOptionsType6",
     "TargetOptionsType6Platform",
+    "TargetOptionsType7",
+    "TargetOptionsType7Platform",
     "TestWebhookDeliveryRequest",
     "TestWebhookDeliveryResponse",
     "TestWebhookDeliveryResponseSentEvent",

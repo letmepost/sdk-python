@@ -37,8 +37,9 @@ class CreatePostRequest:
             publish_now (bool | Unset): Explicit immediate-publish mode. Mutually exclusive with `scheduledAt`
                 (`mode_conflict`). When neither is set the request publishes immediately.
             scheduled_at (datetime.datetime | Unset): ISO-8601 timestamp at least 1 second in the future. When set, every
-                target row is queued and the response is 202. Scheduled posts currently accept text only — media and
-                firstComment require an immediate publish. Example: 2026-06-01T12:00:00.000Z.
+                target row is queued and the response is 202. Scheduled posts accept text and media (media refs persist and the
+                worker reads them back at fire time); `firstComment` (rule `scheduledAt.no_first_comment`) and Bluesky reply
+                threading (rule `scheduledAt.no_bluesky_reply`) require an immediate publish. Example: 2026-06-01T12:00:00.000Z.
             profile_id (UUID | Unset): Profile scope for this batch. Use to target a specific workspace when the API key or
                 OAuth token is org-wide. Forbidden when the key is already scoped to a different profile (rule
                 `profile.scope_mismatch`). Omit to fall back to the key's bound profile.

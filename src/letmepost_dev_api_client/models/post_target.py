@@ -20,6 +20,7 @@ if TYPE_CHECKING:
     from ..models.target_options_type_4 import TargetOptionsType4
     from ..models.target_options_type_5 import TargetOptionsType5
     from ..models.target_options_type_6 import TargetOptionsType6
+    from ..models.target_options_type_7 import TargetOptionsType7
 
 
 T = TypeVar("T", bound="PostTarget")
@@ -40,9 +41,9 @@ class PostTarget:
             first_comment (FirstComment | Unset): Auto-posted reply to the published post. Bluesky-only today; ignored on
                 platforms that don't support it.
             options (TargetOptionsType0 | TargetOptionsType1 | TargetOptionsType2 | TargetOptionsType3 | TargetOptionsType4
-                | TargetOptionsType5 | TargetOptionsType6 | Unset): Per-target platform options. Discriminated on `platform`;
-                the discriminator must match the resolved account's platform or the request fails with
-                `targets.options.platform_mismatch`. Replaces the v0 top-level `pinterest` / `threads` / `twitter` keys.
+                | TargetOptionsType5 | TargetOptionsType6 | TargetOptionsType7 | Unset): Per-target platform options.
+                Discriminated on `platform`; the discriminator must match the resolved account's platform or the request fails
+                with `targets.options.platform_mismatch`. Replaces the v0 top-level `pinterest` / `threads` / `twitter` keys.
     """
 
     account_id: UUID | Unset = UNSET
@@ -58,6 +59,7 @@ class PostTarget:
         | TargetOptionsType4
         | TargetOptionsType5
         | TargetOptionsType6
+        | TargetOptionsType7
         | Unset
     ) = UNSET
     additional_properties: dict[str, Any] = _attrs_field(init=False, factory=dict)
@@ -69,6 +71,7 @@ class PostTarget:
         from ..models.target_options_type_3 import TargetOptionsType3
         from ..models.target_options_type_4 import TargetOptionsType4
         from ..models.target_options_type_5 import TargetOptionsType5
+        from ..models.target_options_type_6 import TargetOptionsType6
 
         account_id: str | Unset = UNSET
         if not isinstance(self.account_id, Unset):
@@ -106,6 +109,8 @@ class PostTarget:
             options = self.options.to_dict()
         elif isinstance(self.options, TargetOptionsType5):
             options = self.options.to_dict()
+        elif isinstance(self.options, TargetOptionsType6):
+            options = self.options.to_dict()
         else:
             options = self.options.to_dict()
 
@@ -138,6 +143,7 @@ class PostTarget:
         from ..models.target_options_type_4 import TargetOptionsType4
         from ..models.target_options_type_5 import TargetOptionsType5
         from ..models.target_options_type_6 import TargetOptionsType6
+        from ..models.target_options_type_7 import TargetOptionsType7
 
         d = dict(src_dict)
         _account_id = d.pop("accountId", UNSET)
@@ -182,6 +188,7 @@ class PostTarget:
             | TargetOptionsType4
             | TargetOptionsType5
             | TargetOptionsType6
+            | TargetOptionsType7
             | Unset
         ):
             if isinstance(data, Unset):
@@ -234,11 +241,19 @@ class PostTarget:
                 return componentsschemas_target_options_type_5
             except (TypeError, ValueError, AttributeError, KeyError):
                 pass
+            try:
+                if not isinstance(data, dict):
+                    raise TypeError()
+                componentsschemas_target_options_type_6 = TargetOptionsType6.from_dict(data)
+
+                return componentsschemas_target_options_type_6
+            except (TypeError, ValueError, AttributeError, KeyError):
+                pass
             if not isinstance(data, dict):
                 raise TypeError()
-            componentsschemas_target_options_type_6 = TargetOptionsType6.from_dict(data)
+            componentsschemas_target_options_type_7 = TargetOptionsType7.from_dict(data)
 
-            return componentsschemas_target_options_type_6
+            return componentsschemas_target_options_type_7
 
         options = _parse_options(d.pop("options", UNSET))
 
